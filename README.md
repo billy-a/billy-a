@@ -63,7 +63,6 @@ A single-file household budget app that works offline on desktop and phone.
 A super app for couples, with games, budget, travel plans, and more in one place.
 
 - React and TypeScript app on Vite
-- Early stage
 
 ---
 
