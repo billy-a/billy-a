@@ -1,49 +1,124 @@
-# Hi, I'm Billy
+# Hi, I'm Billy 👋
 
-I am a software engineer. I build web apps and tools.
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Software+Engineer;Full-Stack+Web+Developer;Building+Web+Apps+and+Tools)
 
-I build in public. I test what I make, and I share what I learn, including the bounties I enter and the tools I make along the way.
+![Profile Views](https://komarev.com/ghpvc/?username=billy-a&label=Profile%20views&color=0e75b6&style=flat)
 
-## Now
+*Software engineer building web apps and tools, from idea to working product.*
 
-I am building Studio Clip, a tool to create 3D video with AI and clip videos. More details later.
+---
 
-## What I do now
+## 👨‍💻 About Me
 
-- make.fun bounties. I build small, working entries and compete for USDC prizes on Solana.
-- Web apps. Simple, useful apps that run in the browser.
-- Agent skills. Reusable instructions that help an agent do a job well.
-- Tutorials. Short, practical guides for people starting out with coding.
+I am a software engineer focused on full-stack web development. I build practical web apps and tools, with clean backends, simple interfaces, and real data behind them.
 
-## Featured project
+I like small, useful software that solves one clear problem well, and I learn by shipping it.
 
-### Yest Budget, household budget site
+---
 
-A single-file household budget app that works offline on desktop and phone. Add income and expenses, track categories, set budgets, and follow a savings goal.
+## 💼 Portfolio
 
-- Built for the $50 make.fun bounty "Make the best household budget site"
+### Studio Clip
+
+A tool to create 3D video with AI and clip videos. It builds short videos with captions and hooks.
+
+- Clip engine using ffmpeg and vendored OpenShorts code for subtitles
+- Short videos made with Studio Clip are posted as Joyride Arcade Lab on TikTok and Instagram
+- More details later
+
+### Personal Utility Toolbox
+
+A personal, modular utility toolbox. Each tool is a standalone feature reached from the sidebar.
+
+- React web app with a Fastify API and shared types
+- Docker for development and production
+- Projects for each customer or environment, with their own settings, data, and tools
+
+### Mall Directory App
+
+A full-stack mall website where shoppers can browse stores and live promotions, and admins can manage listings.
+
+- Frontend: Next.js, TailwindCSS
+- Backend: Node.js, Express, PostgreSQL, JWT auth
+- Admin panel for managing stores and promotions
+
+### Yest Budget
+
+A single-file household budget app that works offline on desktop and phone.
+
+- Add income and expenses, track categories, set budgets, and follow a savings goal
 - No build step, no external dependencies, data saved in the browser
-- Repo: `billy-a/household-budget-site`, TODO: add link after upload
 
-## Other work
+### Super App
 
-- Studio Clip engine. The clip engine behind Studio Clip. It builds short videos, with captions and hooks, using ffmpeg and vendored OpenShorts code for subtitles.
-- Personal utility toolbox. A modular toolbox. Each tool is a standalone feature in the sidebar. React web app, Fastify API, Docker, with projects for each customer or environment.
-- Super app. A React and TypeScript app on Vite. Early stage.
-- Mall directory app. A mall directory. Shoppers browse stores and live promotions, admins manage listings. Next.js and Tailwind on the front, Node, Express, and PostgreSQL on the back, with JWT admin login.
+A React and TypeScript app on Vite. Early stage.
 
-## Skills
+---
 
-- JavaScript, HTML, CSS
-- Agent tools
-- GitHub
-- Solana / USDC bounties
+## 🔬 What I Work With
 
-## Links
+**⚡ Full-Stack Web Development**
+
+- Modern frontends with React, Next.js, and TypeScript, styled with TailwindCSS
+- Backends and APIs with Node.js, Express, and Fastify
+- Data with PostgreSQL
+
+**🎬 Video and Clip Tooling**
+
+- Building short videos with ffmpeg, captions, and hooks
+- Clip workflows for social content
+
+**☁️ Development and Deployment**
+
+- Docker for consistent development and production setups
+- Git and GitHub for version control
+
+---
+
+## 💻 Tech Stack
+
+**Frontend**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+
+**Backend**
+
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+
+**Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=for-the-badge&logo=ffmpeg&logoColor=white)
+
+---
+
+## 📊 GitHub Analytics
+
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=billy-a&theme=tokyo-night&hide_border=true&area=true)
+
+![Billy's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=billy-a&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0D1117)
+![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=billy-a&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117)
+
+---
+
+## 📫 Connect With Me
 
 - Instagram: https://www.instagram.com/joyridearcadelab/
 - TikTok: https://www.tiktok.com/@joyridearcadelab
 - Threads: https://www.threads.com/@joyridearcadelab
-- make.fun: TODO, add your make.fun profile URL
 
-Joyride Arcade Lab is my content project on TikTok, Threads, and Instagram. On TikTok and Instagram it posts cool facts and clips. Instagram has 12 posts, and the account is listed as a creator account from Indonesia. I use Threads to discuss new things in tech and AI.
+Joyride Arcade Lab is my content project on TikTok, Threads, and Instagram. On TikTok and Instagram it posts cool facts and clips. I use Threads to discuss new things in tech and AI.
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer)
