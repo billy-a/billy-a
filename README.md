@@ -109,9 +109,13 @@ A super app for couples, with games, budget, travel plans, and more in one place
 
 ## 📫 Connect With Me
 
+- Email: billyar.dev@gmail.com
+- Threads: https://www.threads.com/@joyridearcadelab
+
+You can reach me by email or on Threads.
+
 - Instagram: https://www.instagram.com/joyridearcadelab/
 - TikTok: https://www.tiktok.com/@joyridearcadelab
-- Threads: https://www.threads.com/@joyridearcadelab
 
 Joyride Arcade Lab is my content project on TikTok, Threads, and Instagram. On TikTok and Instagram it posts cool facts and clips. I use Threads to discuss new things in tech and AI.
 
