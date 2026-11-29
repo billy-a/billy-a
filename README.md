@@ -117,6 +117,6 @@ You can reach me by email or on Threads.
 - Instagram: https://www.instagram.com/joyridearcadelab/
 - TikTok: https://www.tiktok.com/@joyridearcadelab
 
-Joyride Arcade Lab is my content project on TikTok, Threads, and Instagram. On TikTok and Instagram it posts cool facts and clips. I use Threads to discuss new things in tech and AI.
+Joyride Arcade Lab is my content project on TikTok and Instagram. On TikTok and Instagram it posts cool facts and clips. I use Threads to discuss new things in tech and AI.
 
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer)
