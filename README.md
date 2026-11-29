@@ -25,6 +25,7 @@ An AI agent skill that makes AI-sounding text read like a person wrote it. A sim
 - 7 rules only, with Bahasa Indonesia before and after examples
 - Removes stiff AI words, em dashes, bold labels, and dramatic closers
 - Keeps every fact, name, number, and link exactly as it was
+- First of several Yest skills. More useful skills will be added slowly.
 - Repo: https://github.com/billy-a/yest-skill-humanizer
 
 ### Studio Clip
