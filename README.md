@@ -5,7 +5,7 @@
 <br/>
 
 <h1 align="center">
-  Hi, I'm Billy Aristio 👋
+  Hi, I'm Billy 👋
 </h1>
 
 <p align="center">
@@ -154,9 +154,3 @@ You can reach me by email or on Threads.
 * 🎵 **TikTok:** https://www.tiktok.com/@joyridearcadelab
 
 Joyride Arcade Lab is my content project on TikTok and Instagram. On TikTok and Instagram it posts cool facts and clips. I use Threads to discuss new things in tech and AI.
-
-<br/>
-
-<div align="left">
-  <code>🔴 🟡 🟢 billy-a@macbook-pro:~ (zsh) . exit 0</code>
-</div>
