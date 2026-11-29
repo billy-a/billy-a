@@ -1,16 +1,16 @@
 # Hi, I'm Billy 👋
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Software+Engineer;Full-Stack+Web+Developer;Building+Web+Apps+and+Tools)
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38B2AC&center=true&vCenter=true&width=600&lines=Software+Engineer;AI+Engineer;Full-Stack+Web+Developer;Building+Web+Apps+and+Tools)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=billy-a&label=Profile%20views&color=0e75b6&style=flat)
 
-*Software engineer building web apps and tools, from idea to working product.*
+*Software engineer and AI engineer building web apps, tools, and AI agent skills.*
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a software engineer focused on full-stack web development. I build practical web apps and tools, with clean backends, simple interfaces, and real data behind them.
+I am a software engineer and AI engineer focused on full-stack web development and AI tools. I build practical web apps and tools, with clean backends, simple interfaces, and real data behind them.
 
 I like small, useful software that solves one clear problem well, and I learn by shipping it.
 
