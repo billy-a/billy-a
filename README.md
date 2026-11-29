@@ -13,7 +13,6 @@ Full-Stack Web Applications · Modular Tools · Cross-Agent AI Skills
   <a href="https://www.threads.com/@joyridearcadelab">
     <img src="https://img.shields.io/badge/Threads-%40joyridearcadelab-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-16A34A?style=flat-square" alt="Open to Opportunities" />
 </p>
 
 </div>
