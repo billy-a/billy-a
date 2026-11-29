@@ -49,9 +49,12 @@ A single-file household budget app that works offline on desktop and phone.
 - Add income and expenses, track categories, set budgets, and follow a savings goal
 - No build step, no external dependencies, data saved in the browser
 
-### Super App
+### Super App for Couples
 
-A React and TypeScript app on Vite. Early stage.
+A super app for couples, with games, budget, travel plans, and more in one place.
+
+- React and TypeScript app on Vite
+- Early stage
 
 ---
 
