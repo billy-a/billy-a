@@ -107,15 +107,6 @@ A super app for couples, with games, budget, travel plans, and more in one place
 
 ---
 
-## 📊 GitHub Analytics
-
-![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=billy-a&theme=tokyo-night&hide_border=true&area=true)
-
-![Billy's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=billy-a&show_icons=true&theme=tokyo-night&hide_border=true&bg_color=0D1117)
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=billy-a&layout=compact&theme=tokyo-night&hide_border=true&bg_color=0D1117)
-
----
-
 ## 📫 Connect With Me
 
 - Instagram: https://www.instagram.com/joyridearcadelab/
