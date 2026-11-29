@@ -70,14 +70,6 @@ A full-stack mall website where shoppers can browse stores and live promotions, 
 * Backend: Node.js, Express, PostgreSQL, JWT auth
 * Admin panel for managing stores and promotions
 
-#### Yest Budget
-
-A single-file household budget app that works offline on desktop and phone.
-
-* Add income and expenses, track categories, set budgets, and follow a savings goal
-* No build step, no external dependencies, data saved in the browser
-* Repo: https://github.com/billy-a/household-budget-site
-
 #### Super App for Couples
 
 A super app for couples, with games, budget, travel plans, and more in one place.
