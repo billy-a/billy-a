@@ -40,6 +40,11 @@ Software Engineer and AI Engineer building production-minded full-stack web appl
 
 #### Open Source
 
+- **[Yest Skill UI Blueprint](https://github.com/billy-a/yest-skill-ui-blueprint)** · *AI Agent Skill*
+  - Research-first UI/UX direction skill that generates per-app `DESIGN.md` and `tokens.css` blueprints with a preview-first checkpoint, anti-slop guardrails, and modern Baseline web standards.
+  - Supports greenfield, redesign, and existing-repo adoption workflows across 6 curated app archetypes with zero runtime dependencies.
+  - **Tech:** Agent Skills Standard (`SKILL.md`), Design Tokens, Modern CSS / Baseline Standards
+
 - **[Yest Skill Humanizer](https://github.com/billy-a/yest-skill-humanizer)** · *AI Agent Skill*
   - Rewrites stiff, robotic AI-generated text into natural Bahasa Indonesia and English while strictly preserving all facts, names, numbers, and links.
   - Structured as a focused 7-rule instruction set with Indonesian before/after benchmarks for high agent reliability.
