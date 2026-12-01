@@ -41,8 +41,8 @@ Software Engineer and AI Engineer building production-minded full-stack web appl
 #### Open Source
 
 - **[Yest Skill Adapter](https://github.com/billy-a/yest-skill-adapter)** · *AI Agent Skill*
-  - 7-phase Agent Skill distiller and cross-harness compiler that audits third-party skills for security and license compliance, prunes unused stacks, and compiles lean portable skills across Antigravity, Claude Code, Codex, and Cursor.
-  - Ships with zero-dependency read-only helper scripts for static auditing, target stack profiling, schema validation, and deterministic Before/After Token Scorecards.
+  - 7-phase Agent Skill distiller, cross-harness compiler, and safe updater that audits third-party skills for security and license compliance, prunes unused stacks, and keeps adapted skills synced with upstream releases via `.adapter-lock.json` without losing local edits.
+  - Ships with zero-dependency read-only helper scripts for static auditing, target stack profiling, upstream update diffs, schema validation, and deterministic Before/After Token Scorecards.
   - **Tech:** Agent Skills Standard (`SKILL.md`), Static Analysis, Cross-Harness Compilation
 
 - **[Yest Skill UI Blueprint](https://github.com/billy-a/yest-skill-ui-blueprint)** · *AI Agent Skill*
