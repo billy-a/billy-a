@@ -40,6 +40,11 @@ Software Engineer and AI Engineer building production-minded full-stack web appl
 
 #### Open Source
 
+- **[Yest Skill Web Boost](https://github.com/billy-a/yest-skill-web-boost)** · *AI Agent Skill*
+  - Measure-first web performance skill that ranks bottlenecks by impact across Core Web Vitals, APIs, SQL, caching, and AI response latency, then fixes the biggest one first and proves the result under slow-phone conditions.
+  - Checks browser feature support and framework docs live instead of trusting model memory, and ships a throttled lab check script with budget exit codes for CI.
+  - **Tech:** Agent Skills Standard (`SKILL.md`), Node.js, Playwright, PostgreSQL
+
 - **[Yest Skill Adapter](https://github.com/billy-a/yest-skill-adapter)** · *AI Agent Skill*
   - 7-phase Agent Skill distiller, cross-harness compiler, and safe updater that audits third-party skills for security and license compliance, prunes unused stacks, and keeps adapted skills synced with upstream releases via `.adapter-lock.json` without losing local edits.
   - Ships with zero-dependency read-only helper scripts for static auditing, target stack profiling, upstream update diffs, schema validation, and deterministic Before/After Token Scorecards.
