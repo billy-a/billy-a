@@ -40,6 +40,11 @@ Software Engineer and AI Engineer building production-minded full-stack web appl
 
 #### Open Source
 
+- **[Yest Skill Stack](https://github.com/billy-a/yest-skill-stack)** · *AI Agent Skill*
+  - Lean, disk-backed 5-phase engineering workflow (`Align -> Plan -> Execute <-> Debug -> Ship`) for medium-to-large repositories, tight session limits, cross-session handoffs, and stacked Issues and MRs/PRs.
+  - Locks goals in plain everyday language with zero repo scan first, slices work into `<=300 LOC` reviewable branches, caps root-cause debugging at 3 attempts, paces scope without dropping tests or verification, and handles GitLab (`glab`) / GitHub (`gh`) stacking plus `git rebase --onto` squash-merge recovery.
+  - **Tech:** Agent Skills Standard (`SKILL.md`), Git (`rebase --update-refs`), GitLab CLI (`glab`), GitHub CLI (`gh`)
+
 - **[Yest Skill Web Boost](https://github.com/billy-a/yest-skill-web-boost)** · *AI Agent Skill*
   - Measure-first web performance skill that ranks bottlenecks by impact across Core Web Vitals, APIs, SQL, caching, and AI response latency, then fixes the biggest one first and proves the result under slow-phone conditions.
   - Checks browser feature support and framework docs live instead of trusting model memory, and ships a throttled lab check script with budget exit codes for CI.
